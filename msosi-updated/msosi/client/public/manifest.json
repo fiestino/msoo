@@ -1,0 +1,16 @@
+{
+  "name": "Msosi - Food Delivery",
+  "short_name": "Msosi",
+  "description": "Your favorite food, delivered fast",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#FF6B00",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
